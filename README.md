@@ -1,4 +1,3 @@
-```markdown
 # 🦖 Raylib Dino Runner (WIP)
 
 > ⚠️ **Work in Progress**  
@@ -74,4 +73,3 @@ MIT License. See [LICENSE](LICENSE).
 
 - [Raylib](https://www.raysan5.com/raylib/) by Ramon Santamaria
 - Original concept inspired by Google Chrome's offline dinosaur game
-```
